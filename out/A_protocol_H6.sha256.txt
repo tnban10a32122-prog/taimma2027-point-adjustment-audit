@@ -1,0 +1,5 @@
+file: out/A_protocol_H6.md
+sha256: 356372885a8a756bc39c312081900acbe5032a1edb5174a83b071ed92716af69
+locked: 2026-12-08 17:11 (UTC+07), before any score was computed on the UCR collection
+ucr_zip_sha256: ac4b991c701e620ae9cc5ebd57ae45593a36cc9c0b6ed5e3c4b7e466cf4783d4
+ucr_files: 250

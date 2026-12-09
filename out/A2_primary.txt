@@ -1,0 +1,25 @@
+﻿recordings 33
+                f1   paf1  aucpr  vuspr
+det                                    
+iforest      0.421  0.993  0.375  0.618
+iforest_raw  0.442  0.948  0.420  0.638
+knn          0.409  0.978  0.377  0.616
+mp           0.411  0.982  0.377  0.618
+pca          0.412  0.981  0.381  0.618
+random       0.392  0.990  0.334  0.581
+raw_level    0.479  0.969  0.428  0.638
+zscore       0.431  0.994  0.372  0.616
+H1 diff 0.004 upper95 0.005 <0.05? True
+H2 tau -0.429 upper95 -0.143 <0.5? True
+H3 zscore 0.0 Holm 0.0 mean diff 0.036
+H3 iforest_raw 0.0 Holm 0.0 mean diff 0.058
+H3 iforest 0.0 Holm 0.0 mean diff 0.038
+H3 knn 0.0 Holm 0.0 mean diff 0.036
+H3 pca 0.0 Holm 0.0 mean diff 0.038
+H3 mp 0.0 Holm 0.0 mean diff 0.038
+H4 0.0368568830890581
+H5 1.6298145055770874e-09
+rank adj {'iforest': 2.0, 'iforest_raw': 8.0, 'knn': 6.0, 'mp': 4.0, 'pca': 5.0, 'random': 3.0, 'raw_level': 7.0, 'zscore': 1.0}
+rank vus {'iforest': 3.0, 'iforest_raw': 1.0, 'knn': 6.0, 'mp': 4.0, 'pca': 5.0, 'random': 8.0, 'raw_level': 2.0, 'zscore': 7.0}
+best-per-recording vus {'iforest_raw': 10, 'raw_level': 7, 'iforest': 5, 'pca': 4, 'mp': 4, 'knn': 3}
+random>=all real adj share 0.030303030303030304

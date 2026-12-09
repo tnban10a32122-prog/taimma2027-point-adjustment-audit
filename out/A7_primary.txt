@@ -1,0 +1,23 @@
+﻿# 50/250 chuoi
+# 100/250 chuoi
+# 150/250 chuoi
+# 200/250 chuoi
+# 250/250 chuoi
+series 250
+H7a adjF1 gap35 - gap0 = -0.192, upper95 -0.164, <0? True
+H7b adjF1 gap35 = 0.056, upper95 0.073, <0.05? False
+H7c AUC-PR gap35 = 0.202, lower95 0.184, >0.05? True
+--- secondary (not registered tests)
+level  median_cov measure best_real  best_real_mean  random_exp   gap  rank_random_exp_of_9  share_real_below_random
+ orig      0.0100    paf1       mlp           0.806       0.558 0.248                     5                    0.465
+ orig      0.0100   aucpr        mp           0.146       0.014 0.131                     9                    0.246
+ 0.01      0.0100    paf1       mlp           0.856       0.634 0.222                     5                    0.470
+ 0.01      0.0100   aucpr        mp           0.166       0.019 0.147                     9                    0.262
+ 0.05      0.0500    paf1       mlp           0.918       0.806 0.112                     2                    0.472
+ 0.05      0.0500   aucpr        mp           0.243       0.051 0.191                     9                    0.260
+  0.1      0.1000    paf1       mlp           0.933       0.857 0.076                     2                    0.485
+  0.1      0.1000   aucpr       mlp           0.302       0.096 0.206                     9                    0.262
+  0.2      0.2000    paf1       mlp           0.940       0.879 0.061                     2                    0.469
+  0.2      0.2000   aucpr       mlp           0.393       0.177 0.216                     9                    0.277
+ 0.35      0.3498    paf1       mlp           0.943       0.887 0.056                     2                    0.456
+ 0.35      0.3498   aucpr       mlp           0.479       0.277 0.202                     9                    0.288

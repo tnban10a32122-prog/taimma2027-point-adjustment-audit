@@ -1,0 +1,4 @@
+data/
+out/scores_*.npz
+__pycache__/
+*.pyc

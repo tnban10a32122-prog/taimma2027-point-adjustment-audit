@@ -1,0 +1,5 @@
+file: out/A_protocol_H7.md
+sha256: ba08736c911de97dae09fae3e5e9c3d67e38717aa493626d690a3323c73e44ac
+content fixed: 2026-12-08 18:00 (UTC+07), file written before scores_UCR.npz existed and before any H7 result
+first H7 result (A7_crop_results.csv): 2026-12-08 18:14 (UTC+07)
+hash re-verified on the user's copy after the run: identical
