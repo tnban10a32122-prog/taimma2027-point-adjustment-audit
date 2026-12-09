@@ -1,7 +1,7 @@
 # Label coverage and point adjustment: a registered audit on three benchmarks
 
 Code, per-series results and registration files for the paper
-**"Label Coverage Decides Whether Point Adjustment Lets Random Scores Rival Anomaly Detectors in a Registered Audit on Three Benchmarks"**
+**"Label Coverage Largely Drives Point Adjustment Inflation in Time Series Anomaly Detection, a Registered Audit with Random and Level-Only Scorers on Three Benchmarks"**
 (submitted to TAIMMA 2027).
 
 The study compares eight unsupervised scorers (random, level only, rolling z-score, two isolation forests,
@@ -67,9 +67,10 @@ Run inside `code/`. Each script writes to `../out/`.
 | Label-free thresholds | `expA_thresholds.py` | `A_thresholds.csv` | Section 5.5 |
 | Coverage experiment (H7) | `expA3_crop.py` | `A7_crop_results.csv`, `A7_primary.txt` | Table 4, Fig. 5, Section 5.4 |
 | Official VUS-PR | `expA_vus_official.py`, `expA3_vus_official.py` | `A_vus_official.csv`, `A3_vus_official.csv` | Section 5.5 |
-| Figures | `figs_paper.py` | `../figures/*.png` | Figs. 1 to 5 (see below) |
+| Random-scorer ceiling, Eq. (1)-(2) | `eq_random_ceiling.py` | printed (0.66, 0.95, 0.99) | Section 3, 5.4 |
+| Figures | `figs_paper.py` | `../figures/*.png` | earlier drafts of Figs. 1 to 5 (see below) |
 
-File names of the figures map to the paper as follows: `fig1_pipeline` is Fig. 1, `fig4_gaps` is Fig. 2, `fig2_ranks` is Fig. 3, `fig5_winners` is Fig. 4 and `fig3_coverage` is Fig. 5.
+The figures as printed in the paper are in `figures/paper_pdf/` (`fig1_pipeline`, `fig2_gaps`, `fig3_ranks`, `fig4_winners`, `fig5_crop` are Figs. 1 to 5). They were redrawn from the same result files in `out/`; the PNG files in `figures/` are the earlier drafts produced by `figs_paper.py`.
 
 `metr.py` holds the four measures and the point-adjustment routine.
 
